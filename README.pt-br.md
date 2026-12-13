@@ -1,5 +1,7 @@
 # KaririCode Framework
 
+[Comece aqui](https://github.com/KaririCode-PHP/examples/blob/main/adoption/README.md) para testar uma aplicação local, o Sanitizer ou o Devkit isolado. As três opções usam recursos públicos. Consulte o perfil testado e as instruções de atualização no guia.
+
 [![en](https://img.shields.io/badge/lang-en-red.svg)](README.md)
 [![pt-br](https://img.shields.io/badge/lang-pt--br-green.svg)](README.pt-br.md)
 
