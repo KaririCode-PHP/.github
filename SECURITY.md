@@ -1,31 +1,36 @@
 # Security policy
 
-This policy covers every repository of the KaririCode-PHP organization that has
-no security policy of its own. A repository with its own `SECURITY.md` follows
-that file.
-
-## Supported versions
-
-Security fixes target the latest release of each package and its main branch.
-Upgrade to the latest release before you report a problem found in an earlier
-one.
+This is the default reporting policy for KaririCode-PHP repositories
+without their own `SECURITY.md`.
 
 ## Reporting a vulnerability
 
-Do not open a public issue, discussion or pull request with vulnerability
-details, credentials or exploit material.
+Report privately to [security@kariricode.org](mailto:security@kariricode.org),
+or use **Report a vulnerability** in the repository's GitHub Security tab
+when available. Include the affected version or commit and observed impact.
+Do not post vulnerability details publicly or send credentials, personal
+data, or production dumps.
 
-Report the vulnerability privately through GitHub: in the affected repository,
-open the **Security** tab and choose **Report a vulnerability**. The report
-reaches the maintainer and stays private until it is disclosed.
+## Maintained releases
 
-Include the affected package and its version or commit, the impact, the steps
-to reproduce it in an environment you are authorized to test, and a suggested
-fix if you have one. Leave out credentials, personal data and unrelated system
-details.
+Start with the latest stable release of the affected component. A repository
+may document other maintained release lines. An older tag or a development
+build does not by itself imply a security maintenance commitment.
 
 ## Coordinated disclosure
 
-The maintainer reviews the report and coordinates the fix and its disclosure
-with you. You are credited only with your permission. No bounty is offered, and
-this policy authorizes no testing of systems you do not own or control.
+Maintainers assess reports based on impact and available evidence and aim to
+coordinate mitigation and disclosure when appropriate. This policy promises
+no fixed response or patch deadline, and it is not a bug bounty.
+
+## Policy boundaries
+
+This policy covers official KaririCode releases and material published by
+repositories to which this default applies. An upstream flaw is in scope even if first found in a
+downstream application.
+
+Application teams review their integrations and operate their own deployments.
+This policy does not offer incident response for third-party systems, a fixed
+service level, or any additional warranty. It does not change the applicable
+license, separate written agreements, or rights and obligations under
+applicable law. This policy is not permission to test any system.
